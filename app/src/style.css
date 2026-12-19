@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #222;
+}
+
+#app {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+}
+
+header {
+  background: #172554;
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 36px;
+}
+
+main {
+  background: white;
+  padding: 30px;
+  margin-top: 25px;
+  border-radius: 12px;
+}
+
+h2 {
+  color: #1d4ed8;
+  margin-top: 25px;
+}
+
+p {
+  line-height: 1.6;
+}
